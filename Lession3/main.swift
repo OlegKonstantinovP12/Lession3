@@ -62,12 +62,13 @@ print("Sum of all numbers of array: \(someNumbers), is \(someNumbers.reduce(0, +
 //let isContains = users.contains("Petr") // возвращает true/false в зависимости от наличии указанного значения в массиве
 someNumbers.contains(10) ? print("Массив \(someNumbers) содержит число 10") : print("Массив \(someNumbers) не содержит число 10")
 
-let isContains = someNumbers.contains(10)
+let numberOfSearch = 10
+let isContains = someNumbers.contains(numberOfSearch)
 
 if isContains {
-    print("Массив \(someNumbers) содержит число 10")
+    print("Массив \(someNumbers) содержит число \(numberOfSearch)")
 } else {
-    print("Массив \(someNumbers) не содержит число 10")
+    print("Массив \(someNumbers) не содержит число \(numberOfSearch)")
 }
 
 //7. Длина массива: Выведи количество элементов в массиве.
