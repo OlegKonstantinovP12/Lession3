@@ -103,7 +103,7 @@ print(sortedFruits)
 /*
  3. Создать массив String и вывести все значениея, длина которых больше 5
  let fruits = ["banana", "orange", "apple", "kiwi"]
- //из этого массива выведется только banana и orange
+ из этого массива выведется только banana и orange
  */
 
 // Первый вариант
@@ -159,9 +159,7 @@ for number in numbers {
     }
 }
 
-
 print("В массиве numbers число \(searchingNumber) встречается \(count) раз")
-
 
 // 6. Удали все элементы массива, которые меньше 5.
 //Вариант 1
