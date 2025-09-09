@@ -7,10 +7,9 @@
 
 import Foundation
 
-/*
-ДЗ 3
-Легкий уровень
- */
+
+//MARK: -  Легкий уровень
+ 
 
 //1. Создай массив из 5 любых чисел. Выведи каждое число на экран с помощью for-in.
 var someNumbers: [Int] = [1, 5, 9, 4, 6]
@@ -19,13 +18,14 @@ var someNumbers: [Int] = [1, 5, 9, 4, 6]
 for number in someNumbers {
     print(number)
 }
+
 //Второй вариант вывода
 someNumbers.forEach { print($0) }
 
 //2. Добавь элемент в конец массива и в начало массива. Выведи результат.
-
 someNumbers.append(3)
 someNumbers.insert(2, at: 0)
+
 print(someNumbers)
 
 //3. Удаление элементов: Удали последний элемент массива и выведи его.
